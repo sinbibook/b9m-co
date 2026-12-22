@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-10-16T07:25:46.483291319Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-22T08:45:44.141379251Z",
     "templateType": "trip_g",
     "propertyId": "101c2560-4541-444a-8a44-2ca7dc3c8b49",
     "homepageId": "01a13eda-98c2-7ef9-a31f-912fda03d1f6"
@@ -22,7 +22,7 @@
     "checkin": "16:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 16시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 20시 00분\n- 저녁 10시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.\n※ 2박 이상 예약 가능합니다.",
-    "usageGuide": "※ 2박 이상 예약 가능합니다.\n\n[입퇴실안내]\n- 입실: 16시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 20시 00분\n- 저녁 10시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.\n※ 2박 이상 예약 가능합니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 25,000원, 아동 1인 25,000원, 유아 1인 25,000원\n(1박기준/현장결제)\n- 비수기 : 영유아 포함 1인당 25,000원\n- 성수기 : 영유아 포함 1인당 25,000원\n※ 2박 이상 예약 가능합니다.\n\n[개별바베큐]\n- 바베큐 형태: 숯불\n- 신청 시간: 제한없음\n- 준비 소요시간: 이용하기 180분전 전 신청필수\n- 이용 요금: 35,000원(1박기준/현장결제)\n※ 이용 시간: 현장문의\n※ 객실 내 바베큐 불가능\n※ 숯/그릴/개인화기 지참 불가능\n\n[불멍]\n- 이용 요금: 객실당 3만원(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 이용 시간: 제한없음\n※ 화재 위험 대비 소화기 비치\n※ 이용 시 사전 문의 필요\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 안마의자\n- 젖병소독기\n- 블루투스 스피커\n\n- 마트 차량 2분(하나로마트)\n- 편의점 차량 3분(CU)\n- 곽지해수욕장 차량 8분\n- 협재해수욕장 차량 15분\n\n[주차장]\n- 주차장 보유\n- 위치: 전용 주차공간 마련",
+    "usageGuide": "[공지사항]\n※ 2박 이상 예약 가능합니다.\n\n[입퇴실안내]\n- 입실: 16시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 20시 00분\n- 저녁 10시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.\n※ 2박 이상 예약 가능합니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n- 비수기 : 영유아 포함 1인당 25,000원\n- 성수기 : 영유아 포함 1인당 25,000원\n※ 2박 이상 예약 가능합니다.\n\n[개별바베큐]\n- 바베큐 형태: 숯불\n- 신청 시간: 제한없음\n- 준비 소요시간: 이용하기 180분전 전 신청필수\n- 이용 요금: 35,000원(1박기준/현장결제)\n※ 이용 시간: 현장문의\n※ 객실 내 바베큐 불가능\n※ 숯/그릴/개인화기 지참 불가능\n\n[불멍]\n- 이용 요금: 객실당 3만원(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 이용 시간: 제한없음\n※ 화재 위험 대비 소화기 비치\n※ 이용 시 사전 문의 필요\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 안마의자\n- 젖병소독기\n- 블루투스 스피커\n\n- 마트 차량 2분(하나로마트)\n- 편의점 차량 3분(CU)\n- 곽지해수욕장 차량 8분\n- 협재해수욕장 차량 15분\n\n[주차장]\n- 주차장 보유\n- 위치: 전용 주차공간 마련",
     "reservationGuide": "※ 2박 이상 예약 가능합니다.",
     "province": "도/시",
     "city": "시/군/구",
@@ -360,63 +360,6 @@
         ]
       },
       {
-        "id": "01a13eda-6eff-75e5-854b-ccc9f13cce86",
-        "name": "부대시설",
-        "description": "편안한 여행을 위한 다양한 부대시설이 마련되어 있습니다.",
-        "usageGuide": "",
-        "displayOrder": 5,
-        "images": [
-          {
-            "id": "01a13eda-7c1e-709c-b656-d5abad20797e",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a13eda-6eff-75e5-854b-ccc9f13cce86/main/1792055867528-bgreziugid.jpg",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a13eda-7bd7-7d5e-a084-510487000ca2",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a13eda-6eff-75e5-854b-ccc9f13cce86/main/1792055867723-c7qtixps4c.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a13eda-7f0b-70e5-8af0-a04da7398886",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a13eda-6eff-75e5-854b-ccc9f13cce86/main/1792055868321-nd4d9en8ec.jpg",
-            "sortOrder": 2,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a13eda-8024-7625-8920-3c9201e86d8a",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a13eda-6eff-75e5-854b-ccc9f13cce86/main/1792055868041-p2zz7i1zaw.jpg",
-            "sortOrder": 3,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a13eda-7da7-7e7e-92c9-63f994ee240d",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a13eda-6eff-75e5-854b-ccc9f13cce86/main/1792055868322-4db2r1pjt8.jpg",
-            "sortOrder": 4,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a13eda-7e74-7a1b-bce3-0a6e46b34889",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a13eda-6eff-75e5-854b-ccc9f13cce86/main/1792055868433-2veqssxnlm.jpg",
-            "sortOrder": 5,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          }
-        ]
-      },
-      {
         "id": "84e591c8-545d-4bf3-8b5c-7fb9ab6c8098",
         "name": "편의 및 주변 시설",
         "description": "편리한 이용을 위해\n다양한 서비스를 제공 드립니다.",
@@ -523,9 +466,9 @@
       {
         "thumbnail": [
           {
-            "id": "7477f64d-7780-4cff-914d-2776a7b6dac8",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/aMiv6w1NyhI5.jpg",
-            "sortOrder": 0,
+            "id": "01a29ceb-5a8d-7f35-849e-5648e3db67a8",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/iKet5dW97CI4.jpg",
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -533,153 +476,153 @@
         ],
         "exterior": [
           {
-            "id": "cfefeed2-8bcb-4b10-aee1-b23742027745",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/01/04/7lgMS3WRurVT.jpg",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "de9a874f-4258-4f29-9ce6-7d5c1257ff46",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/LHsS9D4GYf2r.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "16b17a0e-f179-4402-986d-03864693b863",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/VJngR4KWtCr3.jpg",
+            "id": "01a29ceb-634a-7e99-92e5-8096b0df3ff9",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/fi0moWZ5yXq1.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "e1586cb1-db3b-453d-a7ca-b88a024902cc",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/8nRPaopm25eg.jpg",
+            "id": "01a29ceb-6c39-7b7b-82c6-1cb4f4ee8698",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/89TqAdeEInQh.jpg",
             "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "cdca7b2a-3314-4403-9e0a-2154055cb5ae",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/03/02/ibhjPcw4O0HW.jpg",
+            "id": "01a29ceb-75c0-7435-b8c8-9287ae2d6c09",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/7d9FHm1qewbE.jpg",
             "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "fc1b00ab-452f-4637-9ab5-245330b227d8",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/zC6D8K7WkoV1.jpg",
+            "id": "01a29ceb-80b5-7bc0-ad4f-2ea9a4613946",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/qhn6reGbOvlL.jpg",
             "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "1cc47457-4abe-40bc-bb3c-008e8919d4ce",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/03/02/ERz7ef3SwYjg.jpg",
+            "id": "01a29ceb-8aef-75f2-8104-ca195bef5de9",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/30b5oQtfp9le.jpg",
             "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "93b8613a-57b5-4f28-aa1b-977b268f9002",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/01/04/PA0KvjDk7HGe.jpg",
+            "id": "01a29ceb-95d6-7404-94ae-7a257e81d904",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/ECUFJcmAwVHM.jpg",
             "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "ebc2fe30-f21b-49d0-9f2b-81813e67912e",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/01/04/ceoE5tX9R1jf.jpg",
+            "id": "01a29ceb-9ea9-7ca2-82d7-24f324f8be49",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/Y4vfI5DmBUCp.jpg",
             "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "885d378c-b71f-4e4c-a392-315d297dc9c8",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/01/04/C9nBMNGdgcrz.jpg",
+            "id": "01a29ceb-a8f7-7b20-a276-5974ebfe8c83",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/pAR19YJWld6o.jpg",
             "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "00def3a3-abf0-4cbe-bd4b-a1fcac35039b",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/01/04/Bn3tVhlFDRp4.jpg",
+            "id": "01a29ceb-b31f-7714-8eee-6bf0a655bdb6",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/xwB9dpNf56Rm.jpg",
             "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "5bc72090-2f1b-41ee-bd67-1678983a2131",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/tO2IyJQHdBLf.jpg",
+            "id": "01a29ceb-bc75-767d-b03f-73359b18e89e",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/lVQLGpi147Mw.jpg",
             "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "aa2ee8df-72c8-4597-bec0-d53cb47f24c6",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/cGLOm1CUg6xs.jpg",
+            "id": "01a29ceb-c5d3-7e6b-bb77-1b78fbab3d68",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/FExjH73JNpkA.jpg",
             "sortOrder": 12,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "e6448ee0-4c25-4c14-be8c-5c1f17488f65",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/01/04/RJM61HCschkx.jpg",
+            "id": "01a29ceb-d1cc-7551-af91-2d12dea32e99",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/pkAjaF7sdHhL.jpg",
             "sortOrder": 13,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "648df47d-d35d-4254-896e-6070abd7f247",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/lQCEfu9rHKRW.jpg",
+            "id": "01a29ceb-dafa-719f-8856-96c1e3bbd1cc",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/LaNvu1xV3pKs.jpg",
             "sortOrder": 14,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "799a38a5-2bae-439c-81fd-696baa983346",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/er8VSz3B1H06.jpg",
+            "id": "01a29ceb-e77a-7a05-99c1-c8f9deacc5d9",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/038htWsqzM5d.jpg",
             "sortOrder": 15,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "616fd8f1-8608-4039-bc97-d9ac53ffa92a",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/VZzEIY5nMxbF.jpg",
+            "id": "01a29ceb-f106-75b6-9604-11dc561b6ad3",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/FZza04yrwYt2.jpg",
             "sortOrder": 16,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "6c4d1648-3c62-40e5-8a28-917b7e1b51fa",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/rKiCNu3h8Gag.jpg",
+            "id": "01a29ceb-fad8-7758-bd82-a5eee58c8b0d",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/O6rcpVuIT20x.jpg",
             "sortOrder": 17,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "e188b0cd-1c54-4665-8b3a-b582993f330b",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2024/11/28/H7YXzAWv2u9o.jpg",
+            "id": "01a29cec-06e7-7159-b0e7-70fb06874c75",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/tVKLIH541UsW.jpg",
             "sortOrder": 18,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cec-10b2-7446-9136-ef21c0da4794",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/rNximDeSI9wn.jpg",
+            "sortOrder": 19,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cec-1992-730f-8e5d-704a7035192c",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/EZWqhFAUopVf.jpg",
+            "sortOrder": 20,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -709,7 +652,8 @@
         "kitchen": 1
       },
       "bedTypes": [
-        "퀸 베드"
+        "퀸 베드",
+        "트윈 베드"
       ],
       "bedConfigs": [
         {
@@ -770,48 +714,48 @@
         }
       ],
       "amenities": [
-        "단체",
-        "욕실용품",
-        "일산화탄소 감지기",
-        "무선인터넷",
-        "샴푸",
-        "젖병소독기",
-        "커피머신",
-        "테라스",
-        "침대방",
-        "세탁기",
-        "TV",
-        "VOD",
-        "화재 감지기",
-        "수건",
         "욕조",
-        "유아욕조",
-        "개별바비큐",
-        "소화기",
-        "치약",
-        "전기포트",
-        "무료 WiFi",
         "헤어드라이어",
-        "전자레인지",
+        "수건",
+        "개별바비큐",
         "에어컨",
-        "가스레인지",
-        "바디워시",
-        "화장대",
-        "유아용침대",
-        "비누",
-        "린스",
+        "TV",
+        "세탁기",
+        "무선인터넷",
         "취사시설/도구",
-        "금연",
+        "전기밥솥",
         "냉장고",
-        "전기밥솥"
+        "전자레인지",
+        "전기포트",
+        "커피머신",
+        "유아욕조",
+        "젖병소독기",
+        "유아용침대",
+        "침대방",
+        "화장대",
+        "테라스",
+        "일산화탄소 감지기",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "가스레인지",
+        "치약",
+        "비누",
+        "단체",
+        "VOD",
+        "욕실용품"
       ],
       "roomViews": [
         "마운틴뷰"
       ],
       "roomStructures": [
         "독채",
-        "분리형",
-        "복층"
+        "복층",
+        "분리형"
       ],
       "status": "active",
       "timeSettings": {
@@ -829,7 +773,7 @@
         {
           "thumbnail": [
             {
-              "id": "059e9467-42ea-4b9d-b8d6-64975c89b34f",
+              "id": "01a263d5-ad8b-7f19-ba64-960d40956048",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/01/08/Wjv5Xt7l6G1N.jpg",
               "sortOrder": 1,
               "description": "",
@@ -839,7 +783,7 @@
           ],
           "interior": [
             {
-              "id": "4e67a4f6-1058-41bb-be25-e7bab8ce0a98",
+              "id": "01a263d5-ad8c-7183-9f0f-344cd693c2b0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/oapiX3ykc7Jj.jpg",
               "sortOrder": 2,
               "description": "",
@@ -847,7 +791,7 @@
               "blockId": null
             },
             {
-              "id": "e61b6967-3689-426f-a039-ea0a88dc1c58",
+              "id": "01a263d5-ad8c-7371-a324-d05e1edc95b7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/VekWh5gOaBjY.jpg",
               "sortOrder": 3,
               "description": "",
@@ -855,7 +799,7 @@
               "blockId": null
             },
             {
-              "id": "bbf636f5-f2e2-4b53-ae75-93fa31482e3c",
+              "id": "01a263d5-ad8c-749a-8981-c7d8de378104",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/cNLuiDXFBHGj.jpg",
               "sortOrder": 4,
               "description": "",
@@ -863,7 +807,7 @@
               "blockId": null
             },
             {
-              "id": "4c037cc5-2455-4902-91f4-5d08e86cebde",
+              "id": "01a263d5-ad8c-750e-860c-cac960a973a9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/Z9CMfNvzkBc3.jpg",
               "sortOrder": 5,
               "description": "",
@@ -871,7 +815,7 @@
               "blockId": null
             },
             {
-              "id": "38c63acf-4b81-4642-95be-23f6d92f81cf",
+              "id": "01a263d5-ad8c-76ee-b69d-4eee72f3d2ae",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/Ovkl5QNVciBs.jpg",
               "sortOrder": 6,
               "description": "",
@@ -879,7 +823,7 @@
               "blockId": null
             },
             {
-              "id": "40bf53cb-1418-48f0-bef3-00be8343714f",
+              "id": "01a263d5-ad8c-7861-b92a-26b7f8bc71e6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/X9deb6yVoQfq.jpg",
               "sortOrder": 7,
               "description": "",
@@ -887,7 +831,7 @@
               "blockId": null
             },
             {
-              "id": "e59b7830-9452-44c2-9b48-9ce471cc451a",
+              "id": "01a263d5-ad8c-793c-a85e-dbb0447ac8d5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/hEjLQpWV1RPM.jpg",
               "sortOrder": 8,
               "description": "",
@@ -895,7 +839,7 @@
               "blockId": null
             },
             {
-              "id": "fd1d2b04-c5b3-4abc-baaf-f93771b18c69",
+              "id": "01a263d5-ad8c-7af0-976f-446133f00ad2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/ePCygEYz1Bql.jpg",
               "sortOrder": 9,
               "description": "",
@@ -903,7 +847,7 @@
               "blockId": null
             },
             {
-              "id": "3460cdfd-1565-4762-ab16-f7ed8d79ce12",
+              "id": "01a263d5-ad8c-7bfb-ab49-27c35dfdc38e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/Zmg4CDIabLjH.jpg",
               "sortOrder": 10,
               "description": "",
@@ -911,7 +855,7 @@
               "blockId": null
             },
             {
-              "id": "d799111f-038f-4f3c-b4f3-6defbb9eef28",
+              "id": "01a263d5-ad8c-7ce5-8dfb-b3149a990662",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/gCmTXw39IRj8.jpg",
               "sortOrder": 11,
               "description": "",
@@ -919,7 +863,7 @@
               "blockId": null
             },
             {
-              "id": "e49a9896-83eb-4490-96ca-b3b64be61f7a",
+              "id": "01a263d5-ad8c-7d57-ba26-05de2f1ede2d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/2OUZWxEcXtkG.jpg",
               "sortOrder": 12,
               "description": "",
@@ -927,7 +871,7 @@
               "blockId": null
             },
             {
-              "id": "054d553f-d38d-4236-886c-e24290a01026",
+              "id": "01a263d5-ad8c-7e31-8b72-0e6666cfc501",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/C4BNGIAykMWJ.jpg",
               "sortOrder": 13,
               "description": "",
@@ -935,7 +879,7 @@
               "blockId": null
             },
             {
-              "id": "ecb6659a-71f5-4a67-93fb-ad7ff2656225",
+              "id": "01a263d5-ad8d-7086-93b1-f2cf6fca62ea",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/waNfrdK2bHCn.jpg",
               "sortOrder": 14,
               "description": "",
@@ -943,7 +887,7 @@
               "blockId": null
             },
             {
-              "id": "a9265151-1ce2-4d9b-8b8c-a666184b1508",
+              "id": "01a263d5-ad8d-717e-8029-b814aff6ecc7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/BzCUZOK7JS41.jpg",
               "sortOrder": 15,
               "description": "",
@@ -951,7 +895,7 @@
               "blockId": null
             },
             {
-              "id": "4fced8b4-a02d-4be8-99f8-ae3271faf7db",
+              "id": "01a263d5-ad8d-7257-b12f-05ee329f571f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/9s6PfMKp1Cnz.jpg",
               "sortOrder": 16,
               "description": "",
@@ -959,7 +903,7 @@
               "blockId": null
             },
             {
-              "id": "790e304b-4783-4189-bc54-1894bd5b9900",
+              "id": "01a263d5-ad8d-72c7-85ec-a07670880f24",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/gJiYoDGMc0mj.jpg",
               "sortOrder": 17,
               "description": "",
@@ -967,7 +911,7 @@
               "blockId": null
             },
             {
-              "id": "af50d292-ff8a-411f-ba68-1300cb184a8c",
+              "id": "01a263d5-ad8d-74fe-b4e9-c277f5c1562c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/cxUvd7X1EI3p.jpg",
               "sortOrder": 18,
               "description": "",
@@ -975,7 +919,7 @@
               "blockId": null
             },
             {
-              "id": "d5b000f7-50c7-4e5e-a8de-9d9958c09ea4",
+              "id": "01a263d5-ad8d-775a-a1f5-9982f7e9ac30",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/s8K7AmUuk4Bj.jpg",
               "sortOrder": 19,
               "description": "",
@@ -983,7 +927,7 @@
               "blockId": null
             },
             {
-              "id": "32e2f6aa-bf8b-4b56-8b31-2697327cbe94",
+              "id": "01a263d5-ad8d-7804-b836-caa74d5ba2f6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/iqurlmkOsL93.jpg",
               "sortOrder": 20,
               "description": "",
@@ -991,7 +935,7 @@
               "blockId": null
             },
             {
-              "id": "c0e447a2-261c-4793-b29a-7f3687a2aa17",
+              "id": "01a263d5-ad8d-7908-a6d9-7d0df136a54e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/imXATtVCOM4s.jpg",
               "sortOrder": 21,
               "description": "",
@@ -999,7 +943,7 @@
               "blockId": null
             },
             {
-              "id": "e6b73b67-26a8-4953-b91c-980814ed1b3e",
+              "id": "01a263d5-ad8d-79ef-9cd1-0da25d229ee8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/2noUZ4PyiFbR.jpg",
               "sortOrder": 22,
               "description": "",
@@ -1007,7 +951,7 @@
               "blockId": null
             },
             {
-              "id": "cc101f51-06f4-4b72-b7a5-cc5cc0fc17ad",
+              "id": "01a263d5-ad8d-7b4e-b0ae-ece6f0337360",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/01/08/fRLE8T3VoQ9K.jpg",
               "sortOrder": 23,
               "description": "",
@@ -1015,7 +959,7 @@
               "blockId": null
             },
             {
-              "id": "d06b54ea-d470-47a0-b1fa-411ff745eea0",
+              "id": "01a263d5-ad8d-7bba-8174-3602de63f021",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/3Dh4HR1CdGTz.jpg",
               "sortOrder": 24,
               "description": "",
@@ -1023,7 +967,7 @@
               "blockId": null
             },
             {
-              "id": "c389b7c8-4ba4-4c6a-8509-39e10a8831c8",
+              "id": "01a263d5-ad8d-7d3c-9071-d99d76db76cb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/t3oLfE4JPGzs.jpg",
               "sortOrder": 25,
               "description": "",
@@ -1031,7 +975,7 @@
               "blockId": null
             },
             {
-              "id": "3740642b-205d-42b6-b3b0-eb6665880bbc",
+              "id": "01a263d5-ad8d-7dd7-8620-831a2cfa7637",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/vsqNkHc0d5Ll.jpg",
               "sortOrder": 26,
               "description": "",
@@ -1039,7 +983,7 @@
               "blockId": null
             },
             {
-              "id": "9df026e7-5772-4e36-9291-a00fe3f270f4",
+              "id": "01a263d5-ad8d-7f3c-b12e-87a4672ca467",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/nzu1XwPNRHjt.jpg",
               "sortOrder": 27,
               "description": "",
@@ -1047,7 +991,7 @@
               "blockId": null
             },
             {
-              "id": "5733d0c3-6541-4b58-8c8c-3a23dca196fe",
+              "id": "01a263d5-ad8e-7028-a986-a32bbb341cdf",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/9pvOTqSrDfXV.jpg",
               "sortOrder": 28,
               "description": "",
@@ -1078,7 +1022,8 @@
         "kitchen": 1
       },
       "bedTypes": [
-        "퀸 베드"
+        "퀸 베드",
+        "트윈 베드"
       ],
       "bedConfigs": [
         {
@@ -1139,48 +1084,48 @@
         }
       ],
       "amenities": [
-        "치약",
-        "전기포트",
-        "욕실용품",
-        "유아용침대",
-        "일산화탄소 감지기",
         "욕조",
-        "무선인터넷",
-        "샴푸",
-        "린스",
-        "개별바비큐",
-        "커피머신",
-        "전자레인지",
-        "세탁기",
-        "무료 WiFi",
         "헤어드라이어",
-        "금연",
-        "바디워시",
-        "비누",
-        "젖병소독기",
-        "냉장고",
-        "가스레인지",
+        "수건",
+        "개별바비큐",
+        "에어컨",
         "TV",
+        "세탁기",
+        "무선인터넷",
         "취사시설/도구",
         "전기밥솥",
-        "화재 감지기",
-        "단체",
-        "VOD",
-        "소화기",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "커피머신",
+        "유아욕조",
+        "젖병소독기",
+        "유아용침대",
+        "침대방",
         "화장대",
         "테라스",
-        "침대방",
-        "유아욕조",
-        "수건",
-        "에어컨"
+        "일산화탄소 감지기",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "가스레인지",
+        "치약",
+        "비누",
+        "단체",
+        "VOD",
+        "욕실용품"
       ],
       "roomViews": [
         "마운틴뷰"
       ],
       "roomStructures": [
         "독채",
-        "분리형",
-        "복층"
+        "복층",
+        "분리형"
       ],
       "status": "active",
       "timeSettings": {
@@ -1198,7 +1143,7 @@
         {
           "thumbnail": [
             {
-              "id": "775182c1-a131-4b86-8350-b9b52f3f6731",
+              "id": "01a263d5-adf4-7268-afe2-ff8f45c91b26",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/01/08/gdxn50l9HeM4.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1208,7 +1153,7 @@
           ],
           "interior": [
             {
-              "id": "f64daf05-b44e-4a8b-b289-c0cc82b330db",
+              "id": "01a263d5-adf4-73a4-b5ba-6c7b75b10817",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/J1SLkgBlfYHM.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1216,7 +1161,7 @@
               "blockId": null
             },
             {
-              "id": "a90dd35d-23e1-48b0-87a9-731711df22db",
+              "id": "01a263d5-adf4-753b-bb29-0db183d5a78d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/gJXn7rA8LjEx.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1224,7 +1169,7 @@
               "blockId": null
             },
             {
-              "id": "3d6191ce-d58a-4355-afe3-3d24f44b09a1",
+              "id": "01a263d5-adf4-77aa-aa25-15a898609957",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/DCOA9qrXPml7.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1232,7 +1177,7 @@
               "blockId": null
             },
             {
-              "id": "cc52b762-9595-41a7-a79d-4d442004dd70",
+              "id": "01a263d5-adf4-79bc-bb50-a09ca8928a13",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/FVnwa9NIfRK1.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1240,7 +1185,7 @@
               "blockId": null
             },
             {
-              "id": "084e333a-fde9-4aea-9277-3fe5d685c03b",
+              "id": "01a263d5-adf4-7a8e-8533-c8c9babb56a0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/WZ3DqMxIgjU8.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1248,7 +1193,7 @@
               "blockId": null
             },
             {
-              "id": "674d5f74-9f98-4322-9622-bd89adf11e40",
+              "id": "01a263d5-adf4-7c3b-b342-a488ebc182fd",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/ZvqTuhdcHJeS.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1256,7 +1201,7 @@
               "blockId": null
             },
             {
-              "id": "10e07325-2593-4076-bcc5-d5f18df39d59",
+              "id": "01a263d5-adf4-7d57-a87e-cc6d43208cdb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/Xnt9URPj4wBl.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1264,7 +1209,7 @@
               "blockId": null
             },
             {
-              "id": "665c5428-0d1b-49c4-983d-a537fb2efcff",
+              "id": "01a263d5-adf4-7dc0-bbda-456daaf77809",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/T25vqK4MY673.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1272,7 +1217,7 @@
               "blockId": null
             },
             {
-              "id": "5a5f8b3e-eb30-4f56-93b8-21afdf2e8078",
+              "id": "01a263d5-adf4-7fb6-a16f-d65cb34fbcef",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/D8NOzmiHrg2A.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1280,7 +1225,7 @@
               "blockId": null
             },
             {
-              "id": "a513ca35-c976-4002-aa26-5d0b9f1f9fac",
+              "id": "01a263d5-adf5-7008-b1e9-5f3de0f58597",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/UWH1OoQ4fVjB.jpg",
               "sortOrder": 11,
               "description": "",
@@ -1288,7 +1233,7 @@
               "blockId": null
             },
             {
-              "id": "d62416b2-4f3c-49fc-95f7-92a6c0777849",
+              "id": "01a263d5-adf5-721b-908c-5850165d0faf",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/o2BwrltIpdXe.jpg",
               "sortOrder": 12,
               "description": "",
@@ -1296,7 +1241,7 @@
               "blockId": null
             },
             {
-              "id": "e060e3e9-30fb-4b9d-8363-16456fcb7882",
+              "id": "01a263d5-adf5-73cb-b227-5c25592d034b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/smdoJSpwIqRP.jpg",
               "sortOrder": 13,
               "description": "",
@@ -1304,7 +1249,7 @@
               "blockId": null
             },
             {
-              "id": "fb911e34-ae20-4d81-bb8c-f4fbb32f1056",
+              "id": "01a263d5-adf5-7724-a8df-2ff32a75ac06",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/HYjtou6kadlb.jpg",
               "sortOrder": 14,
               "description": "",
@@ -1312,7 +1257,7 @@
               "blockId": null
             },
             {
-              "id": "061aac75-b1b4-4dd9-9dab-e12ec8319de0",
+              "id": "01a263d5-adf5-78cf-8e5c-bea073f976a9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/JqAnl9axbeUy.jpg",
               "sortOrder": 15,
               "description": "",
@@ -1320,7 +1265,7 @@
               "blockId": null
             },
             {
-              "id": "b49bc749-5d82-4ab0-bc79-b76b2f509483",
+              "id": "01a263d5-adf5-7a16-b61e-fc3133cecfd8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/VjL165yCUS4O.jpg",
               "sortOrder": 16,
               "description": "",
@@ -1328,7 +1273,7 @@
               "blockId": null
             },
             {
-              "id": "063f56a7-d037-459d-9f4d-a5ee85c52deb",
+              "id": "01a263d5-adf5-7a81-b522-19097f84c272",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/Mk2TVA57UFEX.jpg",
               "sortOrder": 17,
               "description": "",
@@ -1336,7 +1281,7 @@
               "blockId": null
             },
             {
-              "id": "f6ba5fd4-e79e-40df-ba66-a92e7fb07780",
+              "id": "01a263d5-adf5-7d05-a2d0-0a28405a53fa",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/12/17/1yaEcBCXtP9p.jpg",
               "sortOrder": 18,
               "description": "",
@@ -1344,7 +1289,7 @@
               "blockId": null
             },
             {
-              "id": "b2cec91e-18ee-4a7e-8046-a11537abc455",
+              "id": "01a263d5-adf5-7e35-a10d-ad5212bb3293",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/12/17/bRSPT2l1q6md.jpg",
               "sortOrder": 19,
               "description": "",
@@ -1352,7 +1297,7 @@
               "blockId": null
             },
             {
-              "id": "7e34d578-ec59-4313-a565-67df7122d930",
+              "id": "01a263d5-adf5-7fb5-a379-1fa4c2a8b884",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/j8QV7cHeDxXK.jpg",
               "sortOrder": 20,
               "description": "",
@@ -1360,7 +1305,7 @@
               "blockId": null
             },
             {
-              "id": "27044a21-c8ce-4176-abf7-bb9011b7e3f2",
+              "id": "01a263d5-adf6-702c-b747-21922509ba6f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/epVKsDFCmc3A.jpg",
               "sortOrder": 21,
               "description": "",
@@ -1368,7 +1313,7 @@
               "blockId": null
             },
             {
-              "id": "7cb90333-a156-4452-9130-d5bbdb1cd861",
+              "id": "01a263d5-adf6-71f9-b60b-c82cd6cec390",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2025/01/08/AmhyW84PTr9L.jpg",
               "sortOrder": 22,
               "description": "",
@@ -1376,7 +1321,7 @@
               "blockId": null
             },
             {
-              "id": "2cb597a7-58d4-4f21-bc59-cd354512661b",
+              "id": "01a263d5-adf6-72d8-b667-e9c9a7a82c77",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/DybIWmGJYu6d.jpg",
               "sortOrder": 23,
               "description": "",
@@ -1384,7 +1329,7 @@
               "blockId": null
             },
             {
-              "id": "4a247d6c-8609-4652-ac2f-92a00f4c4578",
+              "id": "01a263d5-adf6-743e-b64b-fcf2aa5887ce",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/fJF5XeoDYtUS.jpg",
               "sortOrder": 24,
               "description": "",
@@ -1392,7 +1337,7 @@
               "blockId": null
             },
             {
-              "id": "4eb478dd-565e-42f3-98e2-3a7485be7d4d",
+              "id": "01a263d5-adf6-7653-a471-00d2bbcba38b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/UMzvW8FS07pa.jpg",
               "sortOrder": 25,
               "description": "",
@@ -1400,7 +1345,7 @@
               "blockId": null
             },
             {
-              "id": "aea46c2d-d354-430d-b94d-d1dacf6fee22",
+              "id": "01a263d5-adf6-771b-b733-4b1af5dc3f82",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/FvTG2wNc7PZH.jpg",
               "sortOrder": 26,
               "description": "",
@@ -1408,7 +1353,7 @@
               "blockId": null
             },
             {
-              "id": "e699c1f1-c814-492b-b380-7a2db6807437",
+              "id": "01a263d5-adf6-7881-9b79-52cf7965ab42",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/11/28/V1JfiIqtwsQ8.jpg",
               "sortOrder": 27,
               "description": "",
@@ -1462,81 +1407,161 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a13edb-0b3c-7857-b57d-578224719bc1",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055876996-z14ars3puf.webp",
+                    "id": "01a29ced-80e0-7ba4-a938-519bf0f54aea",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139936-r30ev8h06z.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a13edb-0b1b-7be5-893b-e5c1b6326982",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055876972-pz6yx8cv58.webp",
+                    "id": "01a29ced-8024-793a-8ea9-e2750a86b649",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139922-ndqrt4arwh.jpg",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a13edb-0b1a-701e-8484-790513200667",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055876901-qo7o7hgukq.webp",
+                    "id": "01a29ced-8051-738b-81cd-772ba49078b8",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139910-2vkpwx31ak.jpg",
                     "sortOrder": 2,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a13edb-0b3b-77ff-8a69-9dfb3b62baf1",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055876956-t35prck4uj.webp",
+                    "id": "01a29ced-8222-79a1-8fac-4fc7d82ebb45",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139930-0gwzx7wrqn.jpg",
                     "sortOrder": 3,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a13edb-0b40-7606-8504-2ecc6b16dee3",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055876924-lrihrslofs.webp",
+                    "id": "01a29ced-80da-7a03-b563-f244b4ad484c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139922-jualkdgamx.jpg",
                     "sortOrder": 4,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a13edb-0b44-7534-a942-966c975def0b",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055877370-z3kq79zvs8.webp",
+                    "id": "01a29ced-7fea-79d2-9a7e-c95fd436c33e",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139900-hy1gxgzfm4.jpg",
                     "sortOrder": 5,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a13edb-0b45-7526-967f-ea1476335843",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055878011-dqr5ehnp9s.webp",
+                    "id": "01a29ced-80b3-7ef3-8580-e875753664f7",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139911-a034jshxcn.jpg",
                     "sortOrder": 6,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a13edb-0b5c-7ad3-81c7-c4c29650748b",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055878162-k6ysxa8qoc.webp",
+                    "id": "01a29ced-821b-7a3c-90f5-7749c096cccc",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139930-qv65f5bc2l.jpg",
                     "sortOrder": 7,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a13edb-0b5c-7318-af83-7ecaca82dfd6",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055878191-o3ehlj6m1u.webp",
+                    "id": "01a29ced-8216-7124-87e2-0b00d933745a",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139919-a18j41qhub.jpg",
                     "sortOrder": 8,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a13edb-0b5d-7b45-a844-2212942735e5",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1792055878363-oihx2yafsu.webp",
+                    "id": "01a29ced-8205-7e24-a574-c105ee4a9487",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139934-0212rgd0zv.jpg",
                     "sortOrder": 9,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-80de-7d09-9e29-4e3d366ef116",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139906-6u1zmb9e90.jpg",
+                    "sortOrder": 10,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-8220-7c52-969d-3fff1bf81cf6",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139928-lflzgk5le3.jpg",
+                    "sortOrder": 11,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-8209-79d1-8a82-e6315ec45f4f",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139919-zuaabz7hrv.jpg",
+                    "sortOrder": 12,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-811e-7dd2-bb94-a7bf6132dec5",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139921-6k0b8x6ax1.jpg",
+                    "sortOrder": 13,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-8206-76cc-ba29-aa9100135e99",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139940-gwhtbbc5ji.jpg",
+                    "sortOrder": 14,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-8214-7839-9645-a98f2f9848bd",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139931-zkjqvkmunu.jpg",
+                    "sortOrder": 15,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-8214-7a0c-843d-9fa4a657a169",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139926-7gf6zmgvhn.jpg",
+                    "sortOrder": 16,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-819a-7ef5-be95-107f764b58d5",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139943-74k42mqwe3.jpg",
+                    "sortOrder": 17,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-820f-7f8c-aefb-db0b89ee6adf",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139933-o80dlctktq.jpg",
+                    "sortOrder": 18,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-8004-748f-aa5a-2f638e7dacb5",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/index_hero/1797929139932-4kp5badfh9.jpg",
+                    "sortOrder": 19,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1626,9 +1651,49 @@
                 "title": "펜션인사말",
                 "images": [
                   {
+                    "id": "01a29ced-80dc-708b-b1be-bb1c9544981c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1797929139956-4xqs9kq6a2.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-80d8-7e8d-af23-019ad2c1bbb0",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1797929139953-w81cmihwsb.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-8204-7038-9770-fa407c1ea40c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1797929139941-hxro3wiacr.jpg",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-821b-74aa-aadc-a4da49c0b698",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1797929139947-gqntuyh9bk.jpg",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-81db-7370-a398-ffa2edc7398c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1797929139925-9wxc5dyocm.jpg",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
                     "id": "01a13edb-0b68-77ac-963f-dde083de6993",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055879697-x039nucncp.jpg",
-                    "sortOrder": 0,
+                    "sortOrder": 5,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1636,7 +1701,7 @@
                   {
                     "id": "01a13edb-0b81-710f-b6b5-ca4aa31329f9",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055879606-jn7uwm2svg.jpg",
-                    "sortOrder": 1,
+                    "sortOrder": 6,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1644,7 +1709,7 @@
                   {
                     "id": "01a13edb-0b80-7a15-884a-7438ba0740eb",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055879608-5ebn8wqrze.jpg",
-                    "sortOrder": 2,
+                    "sortOrder": 7,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1652,7 +1717,7 @@
                   {
                     "id": "01a13edb-0b83-77ab-a731-3b9e41c7254b",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055879712-67w7pvursa.jpg",
-                    "sortOrder": 3,
+                    "sortOrder": 8,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1660,7 +1725,7 @@
                   {
                     "id": "01a13edb-0b90-798e-9bf6-98d016a803da",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055879920-d4udt5r0ff.jpg",
-                    "sortOrder": 4,
+                    "sortOrder": 9,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1668,7 +1733,7 @@
                   {
                     "id": "01a13edb-0b87-7f17-bf11-4a99238f99fc",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055880057-si97ps1hbm.jpg",
-                    "sortOrder": 5,
+                    "sortOrder": 10,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1676,7 +1741,7 @@
                   {
                     "id": "01a13edb-0b89-734f-9aa5-a8ad3314a1c7",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055880989-64dyi4k2so.jpg",
-                    "sortOrder": 6,
+                    "sortOrder": 11,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1684,7 +1749,7 @@
                   {
                     "id": "01a13edb-0ba2-7f8b-b3f9-46f424f06997",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055881050-puqelbzdo5.jpg",
-                    "sortOrder": 7,
+                    "sortOrder": 12,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1692,7 +1757,7 @@
                   {
                     "id": "01a13edb-0ba2-7502-8ad1-61538899f43f",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055881144-6vpxirl1uz.jpg",
-                    "sortOrder": 8,
+                    "sortOrder": 13,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1700,7 +1765,7 @@
                   {
                     "id": "01a13edb-0ba3-7fef-bd3d-671359e208d5",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055881163-df12t1rizc.jpg",
-                    "sortOrder": 9,
+                    "sortOrder": 14,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1708,7 +1773,7 @@
                   {
                     "id": "01a13edb-0bb0-7737-956b-e3e3f4bdb855",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055881322-cunqlglxwx.jpg",
-                    "sortOrder": 10,
+                    "sortOrder": 15,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1716,7 +1781,7 @@
                   {
                     "id": "01a13edb-0bb0-7e34-85e1-cde3d8baf725",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055881462-l64mhu9a7t.jpg",
-                    "sortOrder": 11,
+                    "sortOrder": 16,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1724,7 +1789,7 @@
                   {
                     "id": "01a13edb-0bb2-70c0-9bda-cab90248777d",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055882135-f33a4l5agx.jpg",
-                    "sortOrder": 12,
+                    "sortOrder": 17,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1732,7 +1797,7 @@
                   {
                     "id": "01a13edb-0bc8-70e6-ab5c-cc4226195692",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055882332-a5m30o5fy9.jpg",
-                    "sortOrder": 13,
+                    "sortOrder": 18,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1740,7 +1805,15 @@
                   {
                     "id": "01a13edb-0bc8-71c0-97ab-95049695b02a",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1792055882434-ic1spuut68.jpg",
-                    "sortOrder": 14,
+                    "sortOrder": 19,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a29ced-8205-7578-b20c-e5e733e68fe8",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a13eda-98c2-7ef9-a31f-912fda03d1f6/main_hero/1797929139949-b8jwg1jxkh.jpg",
+                    "sortOrder": 20,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -2896,7 +2969,11 @@
           "nameEn": "",
           "groupName": ""
         }
-      ]
+      ],
+      "footer": {
+        "ruralStayMark": null,
+        "ruralStayMarks": [ ]
+      }
     }
   }
 }
